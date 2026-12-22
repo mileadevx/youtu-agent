@@ -12,7 +12,7 @@ env:
 
 jobs:
   lint:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -56,7 +56,7 @@ jobs:
   #       run: make coverage
 
   build-docs:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     env:
       OPENAI_API_KEY: fake-for-tests
     steps:
